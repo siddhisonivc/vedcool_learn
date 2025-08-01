@@ -1,0 +1,1683 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vedcoollearn</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+      
+
+    </style>
+</head>
+
+<body>
+    <img src="assets/images/Vector.png" class="top-right-bg" alt="cloud">
+    
+    <!-- Popup Overlay -->
+    <div id="categoryPopup" class="category-popup-overlay">
+        <div class="category-popup-content">
+            <div class="popup-header">
+                <h2 id="popupTitle">Development Courses</h2>
+                <button class="close-popup" onclick="closeCategoryPopup()">&times;</button>
+            </div>
+            <div class="popup-tabs">
+                <button class="tab-btn active" onclick="switchTab('paid')">Paid</button>
+                <button class="tab-btn" onclick="switchTab('free')">Free</button>
+            </div>
+            <div class="popup-courses">
+                <div class="course-grid">
+                    <div class="popup-course-card">
+                        <img src="assets/images/course-bg.jpg" alt="Course">
+                        <div class="course-info">
+                            <h4>Web Development Full Course</h4>
+                            <p>Language: Hinglish</p>
+                        </div>
+                    </div>
+                    <div class="popup-course-card">
+                        <img src="assets/images/course-bg.jpg" alt="Course">
+                        <div class="course-info">
+                            <h4>Web Development Full Course</h4>
+                            <p>Language: Hinglish</p>
+                        </div>
+                    </div>
+                    <div class="popup-course-card">
+                        <img src="assets/images/course-bg.jpg" alt="Course">
+                        <div class="course-info">
+                            <h4>Web Development Full Course</h4>
+                            <p>Language: Hinglish</p>
+                        </div>
+                    </div>
+                    <div class="popup-course-card">
+                        <img src="assets/images/course-bg.jpg" alt="Course">
+                        <div class="course-info">
+                            <h4>Web Development Full Course</h4>
+                            <p>Language: Hinglish</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="popup-footer">
+                <a href="#" class="view-all-courses">All Courses →</a>
+            </div>
+        </div>
+    </div>
+    <nav class="main-navbar">
+        <div class="container">
+            <div class="main-content">
+                <div class="left-content">
+                    <img src="assets/images/main_logo.svg">
+                    <div class="dropdown">
+                        <img src="assets/images/dropdown.svg">
+                        <button class="dropdown-btn">Courses<img src="assets/images/downarrow.svg"
+                                class="dropdownarrow"></button>
+                        <div class="dropdown-content" >
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/devlopment.svg" alt="Development">
+                                </div>
+                                <span>Development</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/buisness.svg" alt="Business">
+                                </div>
+                                <span>Business</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/f&A.svg" alt="Finance & Accounting">
+                                </div>
+                                <span>Finance & Accounting</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/it&software.svg" alt="IT & Software">
+                                </div>
+                                <span>IT & Software</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/office_productivity.svg" alt="Office Productivity">
+                                </div>
+                                <span>Office Productivity</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/personal_devlopment.svg" alt="Personal Development">
+                                </div>
+                                <span>Personal Development</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/design.svg" alt="Design">
+                                </div>
+                                <span>Design</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/marketing.svg" alt="Marketing">
+                                </div>
+                                <span>Marketing</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/lifestyle.svg" alt="Lifestyle">
+                                </div>
+                                <span>Lifestyle</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/photography.svg" alt="Photography">
+                                </div>
+                                <span>Photography</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/helth&fitness.svg" alt="Health & Fitness">
+                                </div>
+                                <span>Health & Fitness</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/music.svg" alt="Music">
+                                </div>
+                                <span>Music</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/teaching&accounting.svg" alt="Teaching & Academics">
+                                </div>
+                                <span>Teaching & Academics</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                            <a href="#" class="dropdown-item">
+                                <div class="icon-wrapper">
+                                    <img src="assets/images/vedcool_learning.svg" alt="Vedcool Learning">
+                                </div>
+                                <span>Vedcool Learning</span>
+                                <img src="assets/images/lessthan.svg" class="dropdown-arrow" alt="Arrow">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="right-content">
+                    <div class="search-bar ms-0">
+                        <img src="assets/images/search-normal.png" alt="serch-icon">
+                        <input type="text" placeholder="Search Course" class="custom-input">
+                    </div>
+                    <div class="link-content">
+                        <div class="link-div">
+                            <a href="#">Tech on Learn</a>
+                            <a href="#">My Learning</a>
+                        </div>
+                        <div class="user-div">
+                            <div class="icons">
+                                <img src="assets/images/heart.svg" alt="hearticon">
+                                <img src="assets/images/cart.svg" alt="carticon">
+                            </div>
+
+                            <div class="profile">
+                                <img src="assets/images/boy.png" alt="Profile">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-----------------------------------------------------------------------------------------------Section 1-->
+    <section class="banner-section ">
+        <div class="container-hero row">
+
+            <!-- Left Section -->
+            <div class="left-section col-lg-6 ">
+                <h1 class="hero-heading">
+                    Start Upskilling<br>
+                    With Our <span class="hero-heading-highlight">
+  &lt;<span id="typewriter-text"></span>|&gt;
+</span>
+
+<br>
+                    Courses
+                </h1>
+                <p class="hero-description">
+                    Vedocol University is your trusted partner in future-focused learning. Maximize the value of your
+                    time and investment with industry-aligned, tech-powered courses accessible to all, and designed to
+                    make you job-ready.
+                </p>
+                <a href="#" class="btn btn-primary explore-btn mt-4">Explore Courses</a>
+            </div>
+            <!-- Right Section -->
+            <div class="right-section">
+                <div class="image-container">
+                    <img src="assets/images/bg.png" alt="Learning illustration" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-----------------------------------------------------------------------------------------------------Section 2-->
+    <section class="features-section">
+        <div class="feature">
+            <img src="assets/images/feature-learn.svg">
+            <p><strong>Learn The<br>Essential Skills</strong></p>
+        </div>
+        <div class="divider"></div>
+        <div class="feature">
+            <img src="assets/images/certification.svg">
+            <p><strong>Earn Certificates<br>And Degrees</strong></p>
+        </div>
+        <div class="divider"></div>
+        <div class="feature">
+            <img src="assets/images/next-carreer.svg">
+            <p><strong>Get Ready for<br>The Next Career</strong></p>
+        </div>
+        <div class="divider"></div>
+        <div class="feature">
+            <img src="assets/images/masters.svg">
+            <p><strong>Master at<br>Different Areas</strong></p>
+        </div>
+    </section>
+
+    <!-------------------------------------------------------------------------------section 3-->
+    <section class="industry-container">
+        <h1 class="industry-title">Select The Industry Where You Want To Learn</h1>
+        <div class="container">
+            <div class="row justify-content-center">
+
+
+                <div class="col-lg-3 ">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/devlopment.svg" alt="Development">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Development
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/buisness.svg" alt="Business">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Business
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3 ">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/f&A.svg" alt="Finance & Accounting">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Finance & Accounting
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/it&software.svg" alt="IT & Software">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            IT & Software
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3 ">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/office_productivity.svg" alt="Office Productivity">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Office Productivity
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/personal_devlopment.svg" alt="Personal Development">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Personal Development
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3 ">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/design.svg" alt="Design">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Design
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/marketing.svg" alt="Marketing">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Marketing
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/lifestyle.svg" alt="Lifestyle">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Lifestyle
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/photography.svg" alt="Photography">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Photography
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/helth&fitness.svg" alt="Health & Fitness">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Health & Fitness
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/music.svg" alt="Music">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Music
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/teaching&accounting.svg" alt="Teaching & Academics">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Teaching & Academics
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+                <div class="col-lg-3">
+                    <button class="industry-btn">
+                        <div class="icon-wrapper">
+                            <img src="assets/images/vedcool_learning.svg" alt="Vedcool Learning">
+                        </div>
+                        <h3 class="d-flex align-items-center gap-2 justify-content-center">
+                            Vedcool Learning
+                            <img src="assets/images/lessthan.svg" class="industry-icon" alt="Arrow">
+                        </h3>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!----------course section------------------------------------------------------------------->
+    <section class="courses-section">
+        <div class="courses-section-container">
+            <h1 class="courses-section-title">Our Courses</h1>
+
+            <div class="courses-section-heding">
+                <span>Development</span>
+                <a href="#">View All<img src="assets/images/course_view_arrow.svg"></a>
+            </div>
+
+            <div class="course-container">
+                <div class="row  gap-4">
+
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+
+
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+
+
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="courses-section-heding">
+                <span>Business</span>
+                <a href="#">View All<img src="assets/images/course_view_arrow.svg"></a>
+            </div>
+
+            <div class="course-container">
+                <div class="row gap-4">
+
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+
+
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+
+
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="courses-section-heding" style="margin: 60px 0px 0px 0px">
+                <div class="explore-course">
+                    <button class="btn explore-all-course">
+                        Explore All Courses
+                        <img src="assets/images/green_arrow.svg" alt="arrow">
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+    <!-----------------------------------sectionnnnnn------------------------------------------------------->
+    <section class="why-choose-section">
+        <div class="why-choose-container">
+            
+            <div class="blur-circle blur-top-left"></div>
+            
+            <div class="blur-circle blur-bottom-right"></div>
+
+            <!-- Square Decorative Images--> 
+            <img src="assets/images/left-squre.svg" alt="" class="decor-square decor-left" />
+            <img src="assets/images/right-squre.svg" alt="" class="decor-square decor-right" />
+
+            <h3 class="subtitle">Why Choose Us</h3>
+            <h1 class="main-title">
+                Explore Yourself All <span class="highlight">Over The World</span>
+            </h1>
+
+            <div class="cards-container">
+                <!-- Card 1 -->
+                <div class="choose-card">
+                    <img src="assets/images/why-first.jpg" alt="Book Free Consultation" class="card-img" />
+                    <h4>Book Free Consultation</h4>
+                    <p>Standards in leadership skills synergize optimal expertise rather than innovative leadership
+                        skills.</p>
+                </div>
+                 <div class="divider"></div>
+                <!-- Card 2 -->
+                <div class="choose-card">
+                    <img src="assets/images/why-secound.jpg" alt="Make Easy Payment" class="card-img" />
+                    <h4>Make Easy Payment</h4>
+                    <p>Making payments is now easier than ever with our seamless and secure system.</p>
+                </div>
+                 <div class="divider"></div>
+
+                <!-- Card 3 -->
+                <div class="choose-card">
+                    <img src="assets/images/why-three.jpg" alt="Schedule First Lesson" class="card-img" />
+                    <h4>Schedule First Lesson</h4>
+                    <p>Schedule your first lesson effortlessly and take the first step toward achieving your learning
+                        goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------------------------------------------------------------------------------------------------->
+
+    <section class="courses-section" style="background-color: white;">
+        <div class="courses-section-container" style="background-color: white;">
+            <h1 class="courses-section-title">Our Courses</h1>
+
+            <!-- New Section -->
+            <div class="course-category-section">
+                <div class="course-category-wrapper">
+                    <button class="btn">All Categories</button>
+                    <button class="btn">Development</button>
+                    <button class="btn">Finance & Accounting</button>
+                    <button class="btn">IT & Software</button>
+                    <button class="btn">Office Productivity</button>
+                    <button class="btn">Personal Development</button>
+                    <button class="btn">Business</button>
+                    <button class="btn">Design</button>
+                    <button class="btn">Marketing</button>
+                    <button class="btn">Lifestyle</button>
+                    <button class="btn">Photography</button>
+                    <button class="btn">Health & Fitness</button>
+                    <button class="btn">Music</button>
+                    <button class="btn">Teaching & Academics</button>
+                    <button class="btn">Vedcool Learning</button>
+
+                </div>
+            </div>
+
+
+            <div class="course-container">
+                <div class="row  gap-4">
+
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+
+
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+
+
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="custom-card">
+                        <div class="course_liftup">
+                            <div class="image-wrapper">
+                                <img src="assets/images/course-bg.jpg" alt="Card Image" />
+                                <div class="img-card">
+                                    <div class="logo-line">
+                                        <img src="assets/images/vedcool_course_logo.svg">
+                                        <div class="icon-bg"><img src="assets/images/heart.svg"></div>
+                                    </div>
+                                    <div class="title-wrapper">
+                                        <h3>
+                                            <span style="color: #0BB06C;">Mobile App</span><br>
+                                            Development
+                                        </h3>
+                                    </div>
+                                    <div class="small-text">
+                                        <p class="duration">Duration : </p>
+                                        <p class="duration-date">6 Months Certification Course</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="course-popup">
+                                <!-- Lesson and Students -->
+                                <div class="course-header">
+                                    <div class="info-item">
+                                        <img src="assets/images/document.svg" alt="Lesson" />
+                                        <span>Students 42</span>
+                                        <img src="assets/images/user.svg" alt="Students" />
+                                        <span>Lesson 8</span>
+                                    </div>
+
+                                    <div class="info-item">
+                                        <img src="assets/images/share.svg" alt="Favorite"
+                                            style="width: 20px;height: 19px;" />
+                                    </div>
+                                </div>
+                                <!-- Title -->
+                                <div class="course-title">
+                                    <span>Web Development Full Course - English / Hindi</span>
+                                </div>
+                                <!-- Subtitle -->
+                                <div class="course-subtitle">
+                                    Learn Web Development from scratch in English & Hindi – perfect for beginners.
+                                </div>
+
+                                <hr class="divider" />
+
+                                <!-- Price and Rating -->
+                                <div class="course-footer">
+                                    <div class="price-block">
+                                        <span class="new-price">₹ 25,000.00</span>
+                                        <span class="old-price">₹ 35,000.00</span>
+                                    </div>
+                                    <div class="rating-block">
+                                        <span class="rating-score">4.5 / 5</span>
+                                        <div class="stars">
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                            <img src="assets/images/ratings.svg" alt="Star" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Buttons -->
+                                <div class="course-buttons">
+                                    <button class="btn add-cart">Add to Cart</button>
+                                    <button class="btn buy-now">Buy Now</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+      <!-- Hero Section -->
+  <section class="edu-hero-section">
+  <div class="extra-container">
+  <div class="edu-hero-wrapper">
+    <div class="edu-hero-left">
+      <img src="assets/images/edu-girl.png" alt="Working Woman" />
+    </div>
+    <div class="edu-hero-right">
+      <h1>We are innovative educational institution to the <span>creation of the student</span></h1>
+      <p>
+        Our team consists of certified IT professionals with expertise in network security, cloud computing,
+        software development, and technical support. With decades of combined experience, we provide strategic
+        IT guidance and technical support tailored to your business needs.
+      </p>
+       <button class="edu-enroll-btn">Enroll Now</button>
+    </div>
+  </div>
+    </div>
+
+</section>
+
+
+  <!-- Instructor Section -->
+<section class="edu-instructor-section">
+  <h2 class="edu-section-heading">Meet Our Expert Instructor</h2>
+  <div class="edu-instructor-grid">
+
+    <div class="edu-instructor-card">
+      <img src="assets/images/instructor-one.jpg" alt="Instructor 1">
+      <div class="instructor-overlay">
+        <h3>Emma Stone</h3>
+        <span>Content Strategist</span>
+         <div class="divider"></div>
+        <div class="icon-row">
+  <img src="assets/images/facebook-02.svg" alt="facebook">
+  <img src="assets/images/instagram.svg" alt="instagram">
+  <img src="assets/images/snapchat.svg" alt="snapchat">
+  <img src="assets/images/pinterest.svg" alt="pinterest">
+</div>
+      </div>
+    </div>
+
+        <div class="edu-instructor-card">
+      <img src="assets/images/instructor-two.jpg" alt="Instructor 1">
+      <div class="instructor-overlay">
+        
+        <h3>Emma Stone</h3>
+        <span>Content Strategist</span>
+       <div class="divider"></div>
+        <div class="icon-row">
+  <img src="assets/images/facebook-02.svg" alt="facebook">
+  <img src="assets/images/instagram.svg" alt="instagram">
+  <img src="assets/images/snapchat.svg" alt="snapchat">
+  <img src="assets/images/pinterest.svg" alt="pinterest">
+</div>
+      </div>
+    </div>
+
+        <div class="edu-instructor-card">
+      <img src="assets/images/instrucor-three.jpg" alt="Instructor 1">
+      <div class="instructor-overlay">
+        <h3>Emma Stone</h3>
+       <span>Content Strategist</span>
+         <div class="divider"></div>
+        <div class="icon-row">
+  <img src="assets/images/facebook-02.svg" alt="facebook">
+  <img src="assets/images/instagram.svg" alt="instagram">
+  <img src="assets/images/snapchat.svg" alt="snapchat">
+  <img src="assets/images/pinterest.svg" alt="pinterest">
+</div>
+      </div>
+    </div>
+
+        <div class="edu-instructor-card">
+      <img src="assets/images/instructor-four.jpg" alt="Instructor 1">
+      <div class="instructor-overlay">
+        <h3>Emma Stone</h3>
+       <span>Content Strategist</span>
+         <div class="divider"></div>
+        <div class="icon-row">
+  <img src="assets/images/facebook-02.svg" alt="facebook">
+  <img src="assets/images/instagram.svg" alt="instagram">
+  <img src="assets/images/snapchat.svg" alt="snapchat">
+  <img src="assets/images/pinterest.svg" alt="pinterest">
+</div>
+      </div>
+    </div>
+
+        <div class="edu-instructor-card">
+      <img src="assets/images/instructor-five.jpg" alt="Instructor 1">
+      <div class="instructor-overlay">
+        <h3>Emma Stone</h3>
+        <span>Content Strategist</span>
+         <div class="divider"></div>
+        <div class="icon-row">
+  <img src="assets/images/facebook-02.svg" alt="facebook">
+  <img src="assets/images/instagram.svg" alt="instagram">
+  <img src="assets/images/snapchat.svg" alt="snapchat">
+  <img src="assets/images/pinterest.svg" alt="pinterest">
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Testimonial Section -->
+<section class="testimonial-section">
+  <div class="testimonial-container">
+    <div class="testimonial-content-wrapper">
+
+
+      <!-- Left Text -->
+      <div class="testimonial-text">
+        <h6>Our Testimonial</h6>
+        <h2 class="fw-bold">What Students Think and<br> Say About <span style="color: #0BB06C;">Vedcool Learn</span></h2>
+        <p class="text-light mt-3">Empowering businesses with cutting-edge technology, reliable support, and seamless integration.</p>
+      </div>
+      <!-- Left Arrow -->
+      <div class="testimonial-arrows">
+        <button id="slideLeft">&#8592;</button>
+      </div>
+      <!-- Testimonial Card -->
+      <div class="testimonial-card-wrapper">
+        <div class="testimonial-box">
+          <div class="testimonial-slider" id="testimonialSlider">
+            <div class="testimonial-slide active" id="testimonialSlide">
+              <h5 id="testimonialTitle" class="fw-bold">Interactive Learning Experience</h5>
+              <p id="testimonialMessage">Experience learning like never before with engaging, hands-on activities and real-time feedback. Our interactive approach keeps you motivated and involved throughout your journey.</p>
+              <div class="d-flex align-items-center gap-3 mt-3">
+                <img id="testimonialImage" src="assets/images/boy.jpg" class="rounded-circle" alt="User"/>
+                <div>
+                  <span id="testimonialName">Luna Hayes</span><br/>
+                  <span id="testimonialRole">Director, Hobby Lobby</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Arrow -->
+      <div class="testimonial-arrows">
+        <button id="slideRight">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- News Section -->
+  <section class="news-section">
+    <div class="">
+      <div class="news-content-wrapper">
+        <h4 class="mb-5 fw-semibold">Read Our Latest News</h4>
+        <div class="row news-container" style="align-items: center;">
+          <!-- Repeat this column for each card -->
+          <div class="col-md-6">
+            <div class="news-card">
+              <img src="assets/images/latest_news.jpg" alt="News"/>
+              <div class="left-latest-news">
+                <h6>How I Stay Productive During Exam Season</h6>
+                <p class="mb-1">Exam season can feel like a whirlwind of deadlines, pressure, and caffeine. But over time, I’ve developed strategies that help me stay focused and manage stress.</p>
+                <button class="read-more">Read More</button>
+              </div>
+            </div>
+          </div>
+          <!-- Repeat x3 -->
+            <div class="col-md-6">
+            <div class="news-card">
+              <img src="assets/images/latest_news.jpg" alt="News"/>
+              <div class="left-latest-news">
+                <h6>How I Stay Productive During Exam Season</h6>
+                <p class="mb-1">Exam season can feel like a whirlwind of deadlines, pressure, and caffeine. But over time, I’ve developed strategies that help me stay focused and manage stress.</p>
+                <button class="read-more">Read More</button>
+              </div>
+            </div>
+          </div>
+           <div class="col-md-6">
+            <div class="news-card">
+              <img src="assets/images/latest_news.jpg" alt="News"/>
+              <div class="left-latest-news">
+                <h6>How I Stay Productive During Exam Season</h6>
+                <p class="mb-1">Exam season can feel like a whirlwind of deadlines, pressure, and caffeine. But over time, I’ve developed strategies that help me stay focused and manage stress.</p>
+                <button class="read-more">Read More</button>
+              </div>
+            </div>
+          </div>
+            <div class="col-md-6">
+            <div class="news-card">
+              <img src="assets/images/latest_news.jpg" alt="News"/>
+              <div class="left-latest-news">
+                <h6>How I Stay Productive During Exam Season</h6>
+                <p class="mb-1">Exam season can feel like a whirlwind of deadlines, pressure, and caffeine. But over time, I’ve developed strategies that help me stay focused and manage stress.</p>
+                <button class="read-more">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer Section -->
+<footer class="footer-section text-white">
+  <div class="footer-section-container">
+    <!-- Newsletter Box -->
+    <div class="newsletter-box p-4 mb-5 rounded">
+      <h4 class="mb-3">Subscribe Our Newsletter For Latest Updates</h4>
+      <div class="d-flex flex-column flex-md-row gap-2">
+        <input type="email" class="form-control" placeholder="Enter Your Email">
+        <button class="btn btn-success">Subscribe Now</button>
+      </div>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="row footer-links">
+ <div class="col-md-2 mb-4 get-in-touch">
+  <h6>Get In Touch!</h6>
+  <p>Have questions or need support? Get in touch with us—we're here to help!</p>
+  <p><strong>+91 96965 96965</strong></p>
+  <p>vedcoollearn123@gmail.com</p>
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+  </div>
+</div>
+
+
+<div class="col-md-2 mb-4 company-info-section">
+  <h6>Company Info</h6>
+  <ul class="company-info-list">
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Instructor</a></li>
+    <li><a href="#">News & Blogs</a></li>
+  </ul>
+</div>
+
+
+      <div class="col-md-3 mb-4 company-info-section">
+        <h6>Top Course Categories</h6>
+        <ul class="list-unstyled company-info-list">
+          <li><a href="#">Development</a></li>
+          <li><a href="#">Business</a></li>
+          <li><a href="#">Finance & Accounting</a></li>
+          <li><a href="#">IT & Software</a></li>
+          <li><a href="#">Personal Development</a></li>
+          <li><a href="#">Design</a></li>
+          <li><a href="#">Teaching & Academics</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-4 company-info-section">
+        <h6>Recent Post</h6>
+        <div class="d-flex mb-3 footer-recant-post">
+          <img src="assets/images/latest_news.jpg" class="me-3 rounded" alt="Post Thumbnail">
+          <div>
+            <p class="mb-1" style="white-space: nowrap;">Importance pf Arts Integration</p>
+            <small class="date-text">
+  <img src="assets/images/watch-small.svg" alt="Watch Icon" class="icon" />
+  10 April, 2025
+</small>
+
+          </div>
+        </div>
+        <div class="d-flex footer-recant-post" >
+          <img src="assets/images/latest_news.jpg" class="me-3 rounded" alt="Post Thumbnail">
+          <div>
+            <p class="mb-1" style="white-space: nowrap;">Importance pf Arts Integration</p>
+          <small class="date-text">
+  <img src="assets/images/watch-small.svg" alt="Watch Icon" class="icon" />
+  10 April, 2025
+</small>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between border-top pt-3 mt-3">
+      <p class="mb-0">&copy; 2025 Vedcool Learn. All rights reserved.</p>
+      <p class="mb-0">Design By <a href="#" class="text-white">Webiote Infotech</a></p>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+        const scrollContainer = document.querySelector('.course-category-section');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        scrollContainer.addEventListener('mousedown', (e) => {
+            isDown = true;
+            scrollContainer.classList.add('active');
+            startX = e.pageX - scrollContainer.offsetLeft;
+            scrollLeft = scrollContainer.scrollLeft;
+        });
+
+        scrollContainer.addEventListener('mouseleave', () => {
+            isDown = false;
+            scrollContainer.classList.remove('active');
+        });
+
+        scrollContainer.addEventListener('mouseup', () => {
+            isDown = false;
+            scrollContainer.classList.remove('active');
+        });
+
+        scrollContainer.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - scrollContainer.offsetLeft;
+            const walk = (x - startX) * 1; // scroll speed
+            scrollContainer.scrollLeft = scrollLeft - walk;
+        });
+    </script>
+
+
+ <script>
+  const testimonials = [
+    {
+      title: "Interactive Learning Experience",
+      message: "Experience learning like never before with engaging, hands-on activities and real-time feedback. Stay excited to learn every step of the way with a fun and immersive experience.",
+      name: "Luna Hayes",
+      role: "Director, Hobby Lobby",
+      image: "assets/images/why-first.jpg"
+    },
+    {
+      title: "Personalized Support",
+      message: "The personalized guidance I received really helped me navigate tough topics. It made me feel confident and supported throughout the journey.",
+      name: "Ravi Patel",
+      role: "Student, IIT Bombay",
+      image: "assets/images/why-first.jpg"
+    },
+    {
+      title: "Results-Driven Platform",
+      message: "I achieved my certification faster than expected, thanks to their well-structured modules. Truly a results-driven platform.",
+      name: "Ananya Sharma",
+      role: "Data Analyst Intern",
+      image: "assets/images/why-first.jpg"
+    }
+  ];
+
+  let current = 0;
+
+  const slider = document.getElementById('testimonialSlider');
+  const slide = document.getElementById('testimonialSlide');
+  const title = document.getElementById('testimonialTitle');
+  const msg = document.getElementById('testimonialMessage');
+  const name = document.getElementById('testimonialName');
+  const role = document.getElementById('testimonialRole');
+  const img = document.getElementById('testimonialImage');
+
+  function updateContent(index) {
+    const t = testimonials[index];
+    title.textContent = t.title;
+    msg.textContent = t.message;
+    name.textContent = t.name;
+    role.textContent = t.role;
+    img.src = t.image;
+  }
+
+  function slideTestimonial(direction) {
+    // Remove active class to trigger slide out
+    slide.classList.remove('active');
+    
+    setTimeout(() => {
+      // Update content
+      current = (direction === 'left')
+        ? (current - 1 + testimonials.length) % testimonials.length
+        : (current + 1) % testimonials.length;
+
+      updateContent(current);
+
+      // Add active class to trigger slide in
+      slide.classList.add('active');
+    }, 300);
+  }
+
+  document.getElementById('slideLeft').addEventListener('click', () => slideTestimonial('left'));
+  document.getElementById('slideRight').addEventListener('click', () => slideTestimonial('right'));
+</script>
+<script>
+  const words = ["POWERFUL"]; // You can add more
+  const typeTarget = document.getElementById("typewriter-text");
+
+  let wordIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+
+  function type() {
+    const currentWord = words[wordIndex];
+    const currentText = currentWord.substring(0, charIndex);
+
+    typeTarget.textContent = currentText;
+
+    if (!isDeleting && charIndex < currentWord.length) {
+      charIndex++;
+      setTimeout(type, 100); // typing speed
+    } else if (isDeleting && charIndex > 0) {
+      charIndex--;
+      setTimeout(type, 50); // deleting speed
+    } else {
+      if (!isDeleting) {
+        isDeleting = true;
+        setTimeout(type, 1000); // pause after full word
+      } else {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        setTimeout(type, 500); // pause before next word
+      }
+    }
+  }
+
+  type();
+</script>
+
+
+
+    <script src="assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
